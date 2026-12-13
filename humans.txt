@@ -1,4 +1,0 @@
----
-name: George Adams IV
-tools:
-  - Nanoc
